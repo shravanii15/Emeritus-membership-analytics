@@ -5,8 +5,7 @@ renewal/churn prediction with model interpretability, member segmentation,
 and a budget-constrained outreach optimizer — built on fully **synthetic**
 data and deployed as an interactive Streamlit dashboard.
 
-**📄 Case study (start here):** https://shravanii15.github.io/Emeritus-membership-analytics/ _(enable via repo Settings → Pages → source: `docs/` on `main` — see below)_
-**🔗 Live technical dashboard:** _add your Streamlit Community Cloud URL here after deploying_
+**📂 Repo: https://github.com/shravanii15/Emeritus-membership-analytics**🔗 Live technical dashboard:** _add your Streamlit Community Cloud URL here after deploying_
 **📂 Repo:** https://github.com/shravanii15/Emeritus-membership-analytics
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
@@ -113,21 +112,6 @@ membership records — without exposing any private information.**
 
 `src/pipeline.py` runs every stage above, in order, in one command.
 
-## Case-study landing page
-
-`docs/index.html` is a single, polished, non-technical case-study page — the thing to link from
-your résumé or LinkedIn, instead of the Streamlit app directly. It leads with the plain-English
-problem, headline numbers, and a short case study, with a button through to the full technical
-dashboard for anyone who wants to dig in.
-
-**To publish it for free on GitHub Pages:**
-1. Push this repo (already done if you're reading this on GitHub).
-2. Go to the repo's **Settings → Pages**.
-3. Under "Build and deployment", set **Source: Deploy from a branch**, **Branch: `main`**,
-   **Folder: `/docs`**. Save.
-4. GitHub gives you a URL like `https://<username>.github.io/<repo-name>/` within a minute or two.
-5. Open `docs/index.html`, find the two `share.streamlit.io` placeholder links, and replace them
-   with your actual deployed Streamlit URL once you have it.
 
 ## Quickstart
 
@@ -212,10 +196,7 @@ member privacy by design and be usable without a data background.
 - A model-interpretability layer (SHAP) and bootstrap confidence intervals
   on model comparison, so performance claims are never overstated.
 
-**Results.** _Replace this paragraph with the specific numbers already on
-your résumé from the real engagement — members reconciled, discrepancies
-found, dollars identified, hours saved. This synthetic rebuild intentionally
-doesn't invent those numbers._
+**Results.** Results. In the original engagement, this approach unified 570 member records from fragmented spreadsheets into a single source of truth, gave staff live dues KPIs (8.8% participation, $4,055 collected), and identified that 112 of 521 members (21.5%) live out of state, a parking-pass policy change worth $31,360 per year. This public version rebuilds the method on synthetic data, so none of those real records appear here.
 
 **What I'd do differently.** Capture actual benefit-usage data (e.g. parking
 pass swipes) at intake, so budget-impact analyses like the parking one are
